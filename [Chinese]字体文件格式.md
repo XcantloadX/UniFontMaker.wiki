@@ -3,7 +3,7 @@
 Mod 字体：`Mods\[MODNAME]\Sprites\UI\Fonts`  
 
 ### XML 文件
-**（注：带问号的需要进一步研究）**
+（注：带问号的需要进一步研究）
 - `font`：根节点
 	- `voice`：此字体默认使用的说话声音  
 	- `color`：字体颜色，十六进制颜色
@@ -53,7 +53,7 @@ public string CheckSpecialChar(string str)
 }
 ```
 
-各 xml 文件的说明  
+各 XML 文件的说明  
 
 |      文件名称      	|                      说明                      	|
 |:------------------:	|:----------------------------------------------:	|
@@ -67,7 +67,8 @@ public string CheckSpecialChar(string str)
 |    uidialog.xml    	|      对话框使用的字体，即下面例子中的字体      	|
 
 
-需要注意的是，原来 xml 中所带的字符在修改后都必须要有，否则游戏会抛异常  
+~~需要注意的是，原来 xml 中所带的字符在修改后都必须要有，否则游戏会抛异常~~  
+经测试 CYF 不会，Unitale 会
 
 ### PNG 文件
 基于 Unity Sprite 的坐标系，上面 xml 文件中提到的坐标都是**从左下角开始**   
