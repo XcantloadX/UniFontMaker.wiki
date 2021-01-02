@@ -63,7 +63,7 @@ public string CheckSpecialChar(string str)
 |     monster.xml    	|              气泡对话框使用的字体              	|
 |  uibattlesmall.xml 	| LV、名称、玩家血量显示使用的字体，一般无需修改 	|
 |  uidamagetext.xml  	|        伤害显示使用的字体，一般无需修改        	|
-| uidamagetransp.xml 	|                      未知                      	|
+| uidamagetransp.xml 	|                上一个字体的透明版本             |
 |    uidialog.xml    	|      对话框使用的字体，即下面例子中的字体      	|
 
 
